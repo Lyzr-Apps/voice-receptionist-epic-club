@@ -1,0 +1,48 @@
+{
+  "agent_name": "Voice Receptionist Agent",
+  "agent_id": "698cb7c653be4f08a4121617",
+  "agent_purpose": "Handles inbound voice calls from hotel guests to answer questions using the knowledge base and collect booking information through natural conversation",
+  "description": "Voice receptionist agent that handles phone calls, uses hotel knowledge base for FAQs, and captures reservation details",
+  "response_schema": {
+    "result": {
+      "guest_name": "string",
+      "contact_info": "string",
+      "room_type": "string",
+      "checkin_date": "string",
+      "checkout_date": "string",
+      "special_requests": "string",
+      "inquiry_type": "string",
+      "conversation_summary": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "guest_name": "John Doe",
+      "contact_info": "john.doe@example.com",
+      "room_type": "Deluxe",
+      "checkin_date": "2023-12-01",
+      "checkout_date": "2023-12-05",
+      "special_requests": "Late check-in and vegan meals",
+      "inquiry_type": "booking",
+      "conversation_summary": "John Doe inquired about booking a Deluxe room with late check-in and vegan meal preferences from December 1st to December 5th, 2023. Contact confirmed as john.doe@example.com."
+    }
+  },
+  "actual_test_response": {
+    "result": {
+      "guest_name": "John Doe",
+      "contact_info": "john.doe@example.com",
+      "room_type": "Deluxe",
+      "checkin_date": "2023-12-01",
+      "checkout_date": "2023-12-05",
+      "special_requests": "Late check-in and vegan meals",
+      "inquiry_type": "booking",
+      "conversation_summary": "John Doe inquired about booking a Deluxe room with late check-in and vegan meal preferences from December 1st to December 5th, 2023. Contact confirmed as john.doe@example.com."
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-11T17:09:38.316812",
+  "test_message_used": "Hello, provide a sample response",
+  "module_outputs": {
+    "documents": []
+  }
+}

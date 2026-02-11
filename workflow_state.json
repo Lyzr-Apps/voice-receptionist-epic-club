@@ -1,0 +1,61 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "Inbound Call",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "voice_agent",
+        "type": "Agent",
+        "label": "Voice Receptionist Agent",
+        "nodeCategory": "agent"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Booking Captured",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "voice_agent"
+      },
+      {
+        "source": "voice_agent",
+        "target": "output_node"
+      }
+    ]
+  },
+  "agents": [
+    {
+      "name": "Voice Receptionist Agent",
+      "agent_id": "698cb7c653be4f08a4121617",
+      "type": "voice",
+      "model": "gpt-4o",
+      "provider": "openai",
+      "has_knowledge_base": true,
+      "rag_id": "698cb7aa8a48476ced101ecb",
+      "rag_name": "hotelinformationkbs5xe",
+      "voice_config": {
+        "initiator": "human",
+        "voice": "alloy",
+        "language": "English"
+      },
+      "response_schema_file": "voice_receptionist_agent_response.json"
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "name": "Hotel Information KB",
+      "rag_id": "698cb7aa8a48476ced101ecb",
+      "rag_name": "hotelinformationkbs5xe",
+      "description": "Contains hotel amenities, room types, rates, policies, and FAQ for the AI receptionist to answer guest questions"
+    }
+  ],
+  "schedules": []
+}
